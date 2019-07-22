@@ -21,11 +21,12 @@ line parser
  - s_section *find_all_sections(line)
 square_finder
  - process_line(s_section[] new_candidates)
- - delete_incompatible(table, section[] new_candidates)     
- - remove_all_for_len(table, y) (not higher than y)
+   - delete_incompatible(table, section[] new_candidates)  
+      - is_compatible(old, new)   
+      - remove_all(int x, int len)
+   - can_build_square(table, s_section)
+   - remove_all_for_len(table, y) (not higher than y)
  - get_all_for_len(table)
- - BOOL can_build_square(table, s_section)
- - remove_all(int x, int len)
 choose bsq by location
 memory allocator
  - void *alloc(name, size)
