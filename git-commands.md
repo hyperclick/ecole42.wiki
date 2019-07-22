@@ -1,2 +1,3 @@
 git branch -a 
-git checkout feature/<branch name>
+
+git checkout feature/{branch name}
