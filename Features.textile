@@ -2,7 +2,9 @@ main to push
 release makefile
 test makefile
 console/file writer
- - print(table)
+ - print_input_file()
+ - print_map_with_candidates(table)
+ - print_map_with_bsq(s_section bsq)
 main loop
 read from file
 read from console
@@ -18,10 +20,13 @@ line parser
  - validate(line)
  - s_section *find_all_sections(line)
 square_finder
- - remove_all_for_len
- - get_all_for_len
+ - process_line(s_section[] new_candidates)
+ - delete_incompatible(table, section[] new_candidates)     
+ - remove_all_for_len(table, y) (not higher than y)
+ - get_all_for_len(table)
  - BOOL can_build_square(table, s_section)
- - incompatible candidates are removed
+ - remove_all(int x, int len)
+choose bsq by location
 memory allocator
  - void *alloc(name, size)
  - int free(name, void *address)
