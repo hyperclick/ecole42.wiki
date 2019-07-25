@@ -1,1 +1,2 @@
-1
+* make just builds
+* no printf
