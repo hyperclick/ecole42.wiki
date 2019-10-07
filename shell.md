@@ -1,6 +1,7 @@
 #!/bin/bash
 
 echo -e '\033[0mTesting validity a Hundred Times in a range from 0 to 4'
+
 ERR=0
 for i in range {1..99}
 	do 
