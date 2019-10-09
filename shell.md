@@ -1,4 +1,5 @@
 #!/bin/bash
+#!/bin/zsh
 
 echo -e '\033[0mTesting validity a Hundred Times in a range from 0 to 4'
 
